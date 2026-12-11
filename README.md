@@ -35,3 +35,10 @@ This project implements an **adaptive gravity model** inspired by the Adaptive R
 ---
 
 Built by @RDM3DC • Aug 2025
+
+
+## AMG mathematical research boundary (2026-12-11)
+
+Distinguish the historical adaptive gravitational parameter from Newton's G_N, Einstein tensor and ARP conductance. K=8pi G_N and Ghat=16pi G_N are conventional normalizations. The unconstrained Lorentzian tensor action proposed in Round 7 is rejected for ghosts; the formal trace-free Ricci observation cannot detect Ricci-flat Weyl curvature and does not establish permanent shear. No modification to the galaxy simulation or new empirical gravity claim.
+
+[Canonical AMG symbol extension](https://github.com/RDM3DC/canonical-core/blob/a48d648a5f6387ae9512f027520c84869c34535f/docs/amg-symbol-registry-v1.md) · [AMG01–06 research record and corrected negative results](https://github.com/RDM3DC/Groks-Matrix-PI_a/blob/29c20648f56035a9bb7132895998fc9c1534b029/README.md). AMG05: 10/10 restricted smooth-near-repeat checks; AMG06 corrected: 6/9, zero successful recoveries in 192 probes, all three efficiency/generalization targets failed. These are synthetic scalar solver results, not new geometry or physics.
